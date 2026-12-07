@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grandguard"
+version = "0.1.0"
+description = "Offline-first scam shield and routine-change early warning for older adults (Spanish & English)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["scam", "fraud", "phishing", "smishing", "elderly", "seniors", "caregiving", "anomaly-detection"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Spanish",
+    "Natural Language :: English",
+    "Topic :: Security",
+    "Intended Audience :: End Users/Desktop",
+]
+dependencies = []
+
+[project.optional-dependencies]
+ai = ["anthropic"]
+
+[project.scripts]
+grandguard = "grandguard.cli:main"
+
+[tool.setuptools]
+packages = ["grandguard"]
